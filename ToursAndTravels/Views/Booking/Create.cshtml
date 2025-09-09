@@ -1,0 +1,55 @@
+﻿@model ToursAndTravels.Models.Booking
+
+
+
+@{
+    ViewData["Title"] = "Book Tour";
+}
+
+<div class="container py-5">
+    <h2 class="text-center fw-bold mb-4">Book @Model.TourName</h2>
+
+    <form asp-action="Create" method="post" class="row g-3">
+        <input type="hidden" asp-for="TourName" />
+
+        <div class="col-md-6">
+            <label asp-for="CustomerName" class="form-label"></label>
+            <input asp-for="CustomerName" class="form-control" />
+            <span asp-validation-for="CustomerName" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="Email" class="form-label"></label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="Phone" class="form-label"></label>
+            <input asp-for="Phone" class="form-control" />
+            <span asp-validation-for="Phone" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="TravelDate" class="form-label"></label>
+            <input asp-for="TravelDate" class="form-control" type="date" />
+            <span asp-validation-for="TravelDate" class="text-danger"></span>
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="NoOfPersons" class="form-label"></label>
+            <input asp-for="NoOfPersons" class="form-control" />
+            <span asp-validation-for="NoOfPersons" class="text-danger"></span>
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-success">Confirm Booking</button>
+        </div>
+    </form>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

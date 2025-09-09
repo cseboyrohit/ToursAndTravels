@@ -1,0 +1,30 @@
+﻿@model ToursAndTravels.Models.Booking
+
+<div class="container py-5">
+    <h2 class="fw-bold mb-4">Booking Details</h2>
+
+    <dl class="row">
+        <dt class="col-sm-3">Tour</dt>
+        <dd class="col-sm-9">@Model.TourName</dd>
+
+        <dt class="col-sm-3">Customer</dt>
+        <dd class="col-sm-9">@Model.CustomerName</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+
+        <dt class="col-sm-3">Phone</dt>
+        <dd class="col-sm-9">@Model.Phone</dd>
+
+        <dt class="col-sm-3">Travel Date</dt>
+        <dd class="col-sm-9">@Model.TravelDate.ToShortDateString()</dd>
+
+        <dt class="col-sm-3">No. of Persons</dt>
+        <dd class="col-sm-9">@Model.NoOfPersons</dd>
+
+        <dt class="col-sm-3">Total Price</dt>
+        <dd class="col-sm-9">₹@Model.TotalPrice</dd>
+    </dl>
+
+    <a asp-action="Bookings" class="btn btn-secondary">Back</a>
+</div>

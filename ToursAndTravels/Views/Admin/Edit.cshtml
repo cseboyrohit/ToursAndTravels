@@ -1,0 +1,49 @@
+﻿@model ToursAndTravels.Models.Booking
+
+<div class="container py-5">
+    <h2 class="fw-bold mb-4">Edit Booking</h2>
+
+    <form asp-action="Edit" method="post" class="row g-3">
+        <input type="hidden" asp-for="Id" />
+
+        <div class="col-md-6">
+            <label asp-for="TourName" class="form-label"></label>
+            <input asp-for="TourName" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="CustomerName" class="form-label"></label>
+            <input asp-for="CustomerName" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="Email" class="form-label"></label>
+            <input asp-for="Email" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="Phone" class="form-label"></label>
+            <input asp-for="Phone" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="TravelDate" class="form-label"></label>
+            <input asp-for="TravelDate" type="date" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="NoOfPersons" class="form-label"></label>
+            <input asp-for="NoOfPersons" class="form-control" />
+        </div>
+
+        <div class="col-md-6">
+            <label asp-for="TotalPrice" class="form-label"></label>
+            <input asp-for="TotalPrice" class="form-control" />
+        </div>
+
+        <div class="col-12">
+            <button type="submit" class="btn btn-success">Save</button>
+            <a asp-action="Bookings" class="btn btn-secondary">Cancel</a>
+        </div>
+    </form>
+</div>

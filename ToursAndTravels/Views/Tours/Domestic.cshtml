@@ -1,0 +1,52 @@
+﻿@{
+    ViewData["Title"] = "Domestic Tours";
+}
+
+<section class="tours-section py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">
+            DOMESTIC <span class="text-danger">TOURS</span>
+        </h2>
+
+        <div class="row g-4">
+            <!-- Tour Card -->
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/domestic1.jpg" class="card-img-top" alt="Tour 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Manali Adventure</h5>
+                        <p class="card-text">Explore the snow-covered Himalayas, river rafting and trekking.</p>
+                        <p class="fw-bold text-danger">₹15,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Manali Adventure" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/domestic2.jpg" class="card-img-top" alt="Tour 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Kerala Backwaters</h5>
+                        <p class="card-text">Enjoy a relaxing houseboat cruise through Alleppey.</p>
+                        <p class="fw-bold text-danger">₹20,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Manali Adventure" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/domestic3.jpg" class="card-img-top" alt="Tour 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Rajasthan Desert Safari</h5>
+                        <p class="card-text">Camel rides, forts, palaces, and rich cultural heritage.</p>
+                        <p class="fw-bold text-danger">₹18,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Manali Adventure" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+  
+
+    </div>
+</section>

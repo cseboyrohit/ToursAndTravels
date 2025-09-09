@@ -1,0 +1,50 @@
+﻿@{
+    ViewData["Title"] = "International Tours";
+}
+
+<section class="tours-section py-5">
+    <div class="container">
+        <h2 class="text-center fw-bold mb-5">
+            INTERNATIONAL <span class="text-danger">TOURS</span>
+        </h2>
+
+        <div class="row g-4">
+            <!-- Tour Card -->
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/international1.jpg" class="card-img-top" alt="Tour 1">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Paris & Switzerland</h5>
+                        <p class="card-text">Experience Eiffel Tower, Swiss Alps, and luxury shopping.</p>
+                        <p class="fw-bold text-danger">₹1,20,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Paris & Switzerland" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/international2.jpg" class="card-img-top" alt="Tour 2">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Dubai Luxury Tour</h5>
+                        <p class="card-text">Desert safari, Burj Khalifa, shopping festival and more.</p>
+                        <p class="fw-bold text-danger">₹80,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Dubai Luxury Tour" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card shadow-lg border-0 h-100">
+                    <img src="~/images/Tours/international3.jpg" class="card-img-top" alt="Tour 3">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Thailand Beach Escape</h5>
+                        <p class="card-text">Pattaya, Phuket, and crystal-clear beaches.</p>
+                        <p class="fw-bold text-danger">₹60,000 / person</p>
+                        <a asp-controller="Booking" asp-action="Create" asp-route-tourName="Thailand Beach Escape" class="btn btn-primary">Book Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

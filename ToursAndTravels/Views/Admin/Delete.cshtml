@@ -1,0 +1,23 @@
+﻿@model ToursAndTravels.Models.Booking
+
+<div class="container py-5">
+    <h2 class="fw-bold text-danger mb-4">Delete Booking</h2>
+    <p>Are you sure you want to delete this booking?</p>
+
+    <dl class="row">
+        <dt class="col-sm-3">Tour</dt>
+        <dd class="col-sm-9">@Model.TourName</dd>
+
+        <dt class="col-sm-3">Customer</dt>
+        <dd class="col-sm-9">@Model.CustomerName</dd>
+
+        <dt class="col-sm-3">Email</dt>
+        <dd class="col-sm-9">@Model.Email</dd>
+    </dl>
+
+    <form asp-action="DeleteConfirmed" method="post">
+        <input type="hidden" asp-for="Id" />
+        <button type="submit" class="btn btn-danger">Yes, Delete</button>
+        <a asp-action="Bookings" class="btn btn-secondary">Cancel</a>
+    </form>
+</div>

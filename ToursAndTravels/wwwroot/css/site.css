@@ -1,0 +1,96 @@
+/* Navbar */
+.navbar .nav-link {
+    color: white !important;
+    margin-right: 15px;
+    font-weight: 500;
+}
+
+    .navbar .nav-link.active,
+    .navbar .nav-link:hover {
+        color: #ff0000 !important; /* Red hover like in screenshot */
+    }
+
+/* Hero section */
+.hero-section h1 {
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
+}
+.about-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.about-section img {
+    max-height: 350px;
+    object-fit: cover;
+}
+
+footer h5 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+footer ul li {
+    margin-bottom: 5px;
+}
+/* Gallery desgin code*/
+.gallery-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.gallery-section img {
+    transition: transform 0.3s;
+}
+
+.gallery-section img:hover {
+    transform: scale(1.05);
+}
+/*  Tours*/
+.tours-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.tours-section .card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+    .tours-section .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    }
+
+.tours-section .btn {
+    border-radius: 20px;
+}
+/* Video Section */
+.video-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.video-section .card {
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.video-section .card:hover {
+ transform: translateY(-5px);
+ box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+ }
+
+/* Contact Page*/
+.contact-section h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+.contact-section .form-control {
+    border-radius: 10px;
+    box-shadow: none;
+}
+
+.contact-section .btn {
+    border-radius: 25px;
+    padding: 10px 20px;
+}
+
